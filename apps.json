@@ -17,20 +17,20 @@
       "tintColor": "#1ED760",
       "versions": [
         {
-          "version": "9.2.2",
-          "buildVersion": "920202587",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa",
-          "size": 125670144,
-          "localizedDescription": "Build: 1.0.0-beta.20-LG-2026-12-07-19-35-04\n\n**Vitrine 1.0.0-beta.20** on **Spotify 9.2.2**\n\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa`: for SideStore\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nBuilt from 446525edefa5fad0ead37b3a7f0353b21f13bedb.\n\nhi vitrine beta 20\n"
+          "version": "9.2.10",
+          "buildVersion": "921003040",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.24-LG-2026-12-22-08-18-41/EeveeSpotify-9.2.10-ESR-1.0.0-beta.24-LG.ipa",
+          "size": 131371298,
+          "localizedDescription": "Build: 1.0.0-beta.24-LG-2026-12-22-08-18-41\n\n**Vitrine 1.0.0-beta.24** on **Spotify 9.2.10**\n\n- `EeveeSpotify-9.2.10-ESR-1.0.0-beta.24-LG.ipa`: for SideStore\n- `EeveeSpotify-9.2.10-ESR-1.0.0-beta.24-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nPixie, the download manager, is built in.\n\nBuilt from 01f8d19e9c396a0e42c7c3ee461606b811f7978e.\n\nhi vitrine beta 24\n"
         },
         {
-          "version": "9.2.2",
-          "buildVersion": "920202587",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
-          "size": 133326143,
-          "localizedDescription": "Build: 7.5.1-2026-12-01-15-33-27\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n"
+          "version": "7.5.1",
+          "buildVersion": "7.5.1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-22-07-54-27/EeveeSpotify-9.2.10-ESR-7.5.1.ipa",
+          "size": 141282488,
+          "localizedDescription": "Build: 7.5.1-2026-12-22-07-54-27\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n"
         },
         {
           "version": "9.2.2",
