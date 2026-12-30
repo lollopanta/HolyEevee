@@ -19,6 +19,14 @@
         {
           "version": "9.2.10",
           "buildVersion": "921003040",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.6.0-2026-12-30-10-04-02/EeveeSpotify-9.2.10-ESR-7.6.0.ipa",
+          "size": 142234863,
+          "localizedDescription": "Build: 7.6.0-2026-12-30-10-04-02\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n"
+        },
+        {
+          "version": "9.2.10",
+          "buildVersion": "921003040",
           "date": "2026-12-22",
           "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.24-LG-2026-12-22-08-18-41/EeveeSpotify-9.2.10-ESR-1.0.0-beta.24-LG.ipa",
           "size": 131371298,
@@ -31,14 +39,6 @@
           "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-22-07-54-27/EeveeSpotify-9.2.10-ESR-7.5.1.ipa",
           "size": 141282488,
           "localizedDescription": "Build: 7.5.1-2026-12-22-07-54-27\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n"
-        },
-        {
-          "version": "9.2.2",
-          "buildVersion": "920202587",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
-          "size": 133395127,
-          "localizedDescription": "Build: 7.5.0-2026-11-28-07-06-39\n\n# this might not be the latest changelog for the tweak version!\n\n* this only grabs from releases/latest as there is no changelog in actions. to check if it is newer than the release, go to commits in the original repo @ [GitHub](https://github.com/jaydenjcpy/EeveeSpotifyReincarnated) :P\n---\n### original changelog:\n\n"
         }
       ]
     }
